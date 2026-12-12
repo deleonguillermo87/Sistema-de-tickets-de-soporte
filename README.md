@@ -1,6 +1,6 @@
 # HelpFlow – Sistema Integral de Gestión de Soporte TI
 
-Prueba de desempeño del Módulo 6 (RIWI). Sistema de tickets de soporte para una empresa con equipos en varias sedes: registrar, priorizar, asignar, escalar y cerrar tickets con trazabilidad, seguridad JWT y observabilidad.
+Sistema de tickets de soporte para una empresa con equipos en varias sedes: registrar, priorizar, asignar, escalar y cerrar tickets con trazabilidad, seguridad JWT y observabilidad.
 
 **Autor:** Guillermo De Leon Rojano
 
